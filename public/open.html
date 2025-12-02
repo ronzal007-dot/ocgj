@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Abrir Caja - CS2</title>
+
+    <!-- CSS global -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/boxes.css">
+
+    <!-- CSS de la animación tipo SkinClub -->
+    <link rel="stylesheet" href="css/open.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html">Cajas</a>
+        <a href="../pages/upgrades.html">Actualizar</a>
+        <a href="../pages/battles.html">Batallas</a>
+        <a href="../pages/daily.html">Cajas Diarias</a>
+    </nav>
+</header>
+
+<main style="padding:30px;">
+    <div id="open-wrapper" class="card">
+
+        <!-- INFO CAJA (JS la rellena) -->
+        <div id="box-info"></div>
+
+        <!-- ANIMACIÓN -->
+        <div id="spin-area" style="margin-top:20px;">
+            <div id="track-container" class="card track-shell">
+                <div id="track" class="track"></div>
+
+                <!-- Línea del resultado -->
+                <div id="center-line" class="center-line"></div>
+            </div>
+        </div>
+
+        <!-- MODAL DEL RESULTADO (oculto por defecto) -->
+        <div id="result-modal" class="result-modal" hidden>
+            <div class="result-card card">
+                <button id="close-result" class="btn btn-outline">Cerrar</button>
+                <div id="result-content"></div>
+            </div>
+        </div>
+
+        <div style="margin-top:20px; display:flex; gap:12px; justify-content:center;">
+            <button id="start-open" class="btn">Abrir Caja</button>
+            <button id="cancel-open" class="btn btn-outline">Volver</button>
+        </div>
+
+        <div id="result" style="margin-top:18px; text-align:center;"></div>
+    </div>
+</main>
+
+<!-- JS -->
+<script src="js/data.js"></script>
+<script src="js/open.js"></script>
+
+</body>
+<!-- Sonido de “tik” repetitivo durante el giro -->
+<audio id="case-tik-sound" src="/audio/case-opening-sound.mp3" preload="auto"></audio>
+
+</html>

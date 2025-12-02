@@ -1,0 +1,116 @@
+/* open.css
+   Estilos específicos para la animación tipo SkinClub
+*/
+
+.track-shell {
+    position: relative;
+    overflow: hidden;
+    height: 140px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.03);
+}
+
+/* Track (pista horizontal) */
+.track {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    will-change: transform;
+    transition: none;
+}
+
+/* Cada item dentro del track */
+.track-item {
+    width: 140px;           /* ancho fijo facilita el cálculo */
+    height: 120px;
+    min-width: 140px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 6px;
+    border-radius: 8px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border: 1px solid rgba(255,255,255,0.03);
+    box-shadow: 0 4px 18px rgba(0,0,0,0.45);
+    overflow: hidden;
+    font-size: 12px;
+    color: #fff;
+}
+
+/* Imagen dentro de item */
+.track-item img {
+    max-width: 100%;
+    max-height: 80px;
+    object-fit: contain;
+    display:block;
+    margin-bottom:6px;
+}
+
+/* Nombre */
+.track-item .t-name {
+    font-size: 12px;
+    text-align: center;
+    padding: 0 6px;
+    line-height: 1.1;
+}
+
+/* Rarity border glow */
+.track-item.rarity-common { border-color: #444; }
+.track-item.rarity-uncommon { box-shadow: 0 6px 20px rgba(79,116,255,0.12); border-color: rgba(79,116,255,0.15); }
+.track-item.rarity-rare { box-shadow: 0 6px 20px rgba(163,78,255,0.12); border-color: rgba(163,78,255,0.15); }
+.track-item.rarity-mythical { box-shadow: 0 6px 22px rgba(255,101,187,0.12); border-color: rgba(255,101,187,0.12); }
+.track-item.rarity-legendary { box-shadow: 0 6px 22px rgba(255,115,115,0.12); border-color: rgba(255,115,115,0.12); }
+.track-item.rarity-exotic { box-shadow: 0 6px 24px rgba(255,204,77,0.18); border-color: rgba(255,204,77,0.12); }
+
+/* Línea central que marca el drop */
+.center-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 6px;
+    transform: translateX(-50%);
+    background: linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,204,77,0.95));
+    box-shadow: 0 0 10px rgba(255,204,77,0.25);
+    border-radius: 2px;
+    z-index: 5;
+}
+
+/* Resultado modal */
+.result-modal {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(6,6,6,0.6);
+    z-index: 50;
+}
+
+.result-card {
+    width: 360px;
+    padding: 18px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.result-card img {
+    width: 220px;
+    height: auto;
+    margin: 8px auto;
+    display:block;
+}
+
+/* Botones */
+#close-result {
+    float: right;
+    margin-top: -8px;
+}
+.result-modal[hidden] {
+    display: none !important;
+}

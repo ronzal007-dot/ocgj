@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apertura de Cajas CS2</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/boxes.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html">Cajas</a>
+        <a href="upgrades.html">Actualizar</a>
+        <a href="battles.html">Batallas</a>
+        <a href="daily.html">Cajas Diarias</a>
+    </nav>
+</header>
+
+<main id="boxes-container">
+    <h1>Cajas Disponibles</h1>
+
+    <div class="boxes-grid" id="boxes-list">
+        <!-- Las cajas se cargarán aquí mediante boxes.js -->
+    </div>
+</main>
+
+
+<!-- 🔥 Modal de resultado (NO debe verse aquí) -->
+<div class="result-modal" id="result-modal" style="display:none;">
+    <div class="result-card">
+        <button id="close-result">Cerrar</button>
+        <img id="result-img" src="" alt="">
+        <h2 id="result-name"></h2>
+    </div>
+</div>
+
+<!-- JS -->
+<script src="js/utils.js"></script>
+<script src="js/data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/boxes.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

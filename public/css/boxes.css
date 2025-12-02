@@ -1,0 +1,73 @@
+/* ===========================
+   CONTENEDOR DE CAJAS
+=========================== */
+
+#boxes-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.boxes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 22px;
+}
+
+/* ===========================
+   CARD DE CAJA
+=========================== */
+
+.box-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    padding: 15px;
+    border-radius: var(--radius);
+    text-align: center;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.box-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary);
+}
+
+.box-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.box-card .box-name {
+    color: white;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.box-card .box-price {
+    color: var(--gold);
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+/* ===========================
+   BOTÓN ABRIR
+=========================== */
+
+.open-box-btn {
+    width: 100%;
+    padding: 8px;
+    background: var(--primary);
+    border-radius: var(--radius);
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.open-box-btn:hover {
+    background: var(--primary-hover);
+}

@@ -1,0 +1,59 @@
+/* ===========================
+   RESET Y VARIABLES
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-main: #0f1115;
+    --bg-secondary: #16191f;
+    --bg-card: #1d2027;
+    
+    --primary: #4f74ff;
+    --primary-hover: #6f8cff;
+    --success: #42c77a;
+    --danger: #ff4b4b;
+    --gold: #ffcc4d;
+
+    --text-main: #ffffff;
+    --text-muted: #9da3b5;
+    --border-color: #2a2e37;
+
+    --radius: 10px;
+    --transition: 0.2s ease-in-out;
+
+    font-family: 'Inter', sans-serif;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+}
+
+/* ===========================
+   TITULOS
+=========================== */
+
+h1, h2, h3 {
+    color: var(--text-main);
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+main {
+    padding: 30px;
+}
